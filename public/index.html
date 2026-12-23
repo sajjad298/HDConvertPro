@@ -1,0 +1,167 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HDConvert Pro - Professional Video Converter</title>
+<meta name="description" content="Convert videos to MP4, 3GP and AVI in 144p, 176x144, 240p, 360p, 480p, 720p and 1080p.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+    <a href="/" class="logo"><span>HD</span>Convert Pro</a>
+    <nav>
+        <a href="#converter">Converter</a>
+        <a href="#features">Features</a>
+        <a href="#about">About</a>
+    </nav>
+    <span class="online"><i></i> Local Engine</span>
+</header>
+
+<main>
+<section class="hero">
+    <div class="tag">POWERED BY FFMPEG</div>
+    <h1>Convert Videos to <span>Any Quality.</span></h1>
+    <p>Convert your videos into MP4, 3GP and AVI formats with resolutions from 144p to 1080p Full HD.</p>
+</section>
+
+<section class="converter" id="converter">
+    <div class="section-heading">
+        <div>
+            <h2>Video Converter</h2>
+            <p>Upload your video and choose your output settings.</p>
+        </div>
+        <span class="secure">Private Processing</span>
+    </div>
+
+    <div class="upload-area" id="dropArea">
+        <input type="file" id="videoInput"
+        accept=".mp4,.3gp,.mkv,.avi,.mov,.webm,.wmv,.flv,.mpeg,.mpg,.m4v" hidden>
+
+        <div class="upload-icon">+</div>
+        <h3>Drop your video here</h3>
+        <p>or click the button below to browse files</p>
+        <button class="browse-btn" id="browseBtn">Choose Video</button>
+        <small>MP4, 3GP, MKV, AVI, MOV, WEBM, WMV, FLV · Maximum 500 MB</small>
+    </div>
+
+    <div class="file-info hidden" id="fileInfo">
+        <div class="file-icon">VIDEO</div>
+        <div class="file-details">
+            <strong id="fileName">video.mp4</strong>
+            <span id="fileSize">0 MB</span>
+        </div>
+        <button class="remove-btn" id="removeBtn" title="Remove video">X</button>
+    </div>
+
+    <div class="preview hidden" id="previewArea">
+        <video id="videoPreview" controls></video>
+    </div>
+
+    <div class="settings">
+        <div class="setting">
+            <label>OUTPUT FORMAT</label>
+            <div class="select-box">
+                <select id="format">
+                    <option value="mp4">MP4 Video</option>
+                    <option value="3gp">3GP Mobile Video</option>
+                    <option value="avi">AVI Video</option>
+                </select>
+            </div>
+        </div>
+
+        <div class="setting">
+            <label>VIDEO QUALITY</label>
+            <div class="select-box">
+                <select id="quality">
+                    <option value="144p">144p - Very Low</option>
+                    <option value="176x144">176×144 - Keypad Mobile</option>
+                    <option value="240p">240p - Low Quality</option>
+                    <option value="360p">360p - Mobile</option>
+                    <option value="480p">480p - SD</option>
+                    <option value="720p" selected>720p - HD</option>
+                    <option value="1080p">1080p - Full HD</option>
+                </select>
+            </div>
+        </div>
+    </div>
+
+    <div class="notice">
+        <span>!</span>
+        Low resolutions are suitable for older devices. 1080p is the maximum output quality.
+    </div>
+
+    <button class="convert-btn" id="convertBtn" disabled>
+        Convert Video
+    </button>
+
+    <div class="progress-area hidden" id="progressArea">
+        <div class="progress-top">
+            <strong id="progressTitle">Processing video...</strong>
+            <span id="progressPercent">0%</span>
+        </div>
+        <div class="progress-track">
+            <div class="progress-fill" id="progressFill"></div>
+        </div>
+        <p id="progressMessage">Please wait while your video is converted.</p>
+    </div>
+
+    <a class="download-btn hidden" id="downloadBtn">
+        Download Converted Video
+    </a>
+
+    <p class="message" id="message"></p>
+</section>
+
+<section class="features" id="features">
+    <div class="section-heading centered">
+        <span class="tag">WHY HDConvert Pro?</span>
+        <h2>Everything You Need</h2>
+        <p>Professional conversion tools in one simple interface.</p>
+    </div>
+
+    <div class="feature-grid">
+        <article class="feature-card">
+            <div>01</div>
+            <h3>Fast Conversion</h3>
+            <p>FFmpeg-powered video processing.</p>
+        </article>
+
+        <article class="feature-card">
+            <div>02</div>
+            <h3>Multiple Qualities</h3>
+            <p>144p to 1080p video resolutions.</p>
+        </article>
+
+        <article class="feature-card">
+            <div>03</div>
+            <h3>Three Formats</h3>
+            <p>MP4, 3GP and AVI conversion.</p>
+        </article>
+
+        <article class="feature-card">
+            <div>04</div>
+            <h3>Private Processing</h3>
+            <p>Your files are processed on your own computer.</p>
+        </article>
+    </div>
+</section>
+
+<section class="about" id="about">
+    <h2>About HDConvert Pro</h2>
+    <p>HDConvert Pro is a local video conversion application. Convert supported video formats to MP4, 3GP or AVI with your preferred resolution. Video processing takes place on your own computer using FFmpeg.</p>
+    <p>Note: Not every older mobile phone supports every video codec or resolution.</p>
+</section>
+</main>
+
+<footer>
+    <a href="/" class="logo"><span>HD</span>Convert Pro</a>
+    <p>Professional Video Conversion · Powered by FFmpeg</p>
+    <small>© 2026 HDConvert Pro. All rights reserved.</small>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
